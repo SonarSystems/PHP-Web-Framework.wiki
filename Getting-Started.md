@@ -11,5 +11,5 @@ To setup the framework you will require the following:
 
 
 ```diff
-- It is not recommended to download from the Master Repository because there will be untested/unfinished features.
+It is not recommended to download from the Master Repository because there will be untested/unfinished features.
 ```
