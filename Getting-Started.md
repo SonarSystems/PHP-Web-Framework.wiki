@@ -9,3 +9,8 @@ To setup the framework you will require the following:
 ## Step 1: Download A Release (usually the latest stable version)
 
 <span style="color: red;">It is not recommended to download from the Master Repository because there will be untested/unfinished features.</span>
+
+```diff
++ this text is highlighted in green
+- this text is highlighted in red
+```
