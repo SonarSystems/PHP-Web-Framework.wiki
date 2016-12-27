@@ -9,7 +9,7 @@
 
 The concept is really simple, an **open source** framework for developing websites without having to manually implement features that are **common** amongst **most** **Modern Websites**.
 
-**History**
+### History
 
 This framework was born from our very own experiences in creating websites over the past few years. We learnt that though other frameworks existed, we didn't feel that they provided all the **basic building blocks** of **Modern Websites** such as login systems, time management, basic blogs etc in a way that was user friendly.
 
