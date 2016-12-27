@@ -8,4 +8,4 @@ To setup the framework you will require the following:
 
 ## Step 1: Download A Release (usually the latest stable version)
 
-_**It is not recommended to download from the Master Repository because there will be untested/unfinished features.**-
+_**It is not recommended to download from the Master Repository because there will be untested/unfinished features.**_
