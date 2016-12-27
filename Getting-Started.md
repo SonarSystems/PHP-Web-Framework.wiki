@@ -22,12 +22,12 @@ _All .htaccess file locations (root meaning the code folder):_
 
 _If you didn't upload the contents of the code folder onto the servers root (root meaning the folder your website URL points to) folder then do the following:_
 
-#RewriteBase should say
+\#RewriteBase should say
 
-#RewriteBase /folderName/public/
+\#RewriteBase /folderName/public/
 
 _If you did upload the contents of the code folder onto the servers root (root meaning the folder your website URL points to) folder then do the following:_
 
-#RewriteBase should say
+\#RewriteBase should say
 
-#RewriteBase /public/
+\#RewriteBase /public/
