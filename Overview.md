@@ -15,16 +15,34 @@ This page will cover the core folders in the root of this project.
 
 <h2 id="app">app</h2>
 
+The contents of this folder contain the pages that the user will view.
+
+Click here for more information about the **app** folder.
+
 <h2 id="classes">classes</h2>
+
+Click here for more information about the **classes** folder.
 
 <h2 id="core">core</h2>
 
+Click here for more information about the **core** folder.
+
 <h2 id="db_backups">db_backups</h2>
+
+Click here for more information about the **db_backups** folder.
 
 <h2 id="elements">elements</h2>
 
+Click here for more information about the **elements** folder.
+
 <h2 id="libs">libs</h2>
+
+Click here for more information about the **libs** folder.
 
 <h2 id="public">public</h2>
 
+Click here for more information about the **public** folder.
+
 <h2 id="templates">templates</h2>
+
+Click here for more information about the **templates** folder.
