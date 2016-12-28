@@ -65,6 +65,10 @@ namespace SonarApp;
 
 **You must use the SonarApp namespace for all controllers.**
 
+
+***
+
+
 ```
 class Home extends Controller
 ```
