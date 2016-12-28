@@ -16,7 +16,27 @@ Before the user can visit the website at least one class is required. By default
 
 ### Class Example
 
-`ererert`
+`<?php
+
+namespace SonarApp;
+
+class Home extends Controller
+{
+	public function index( )
+	{
+		$this->view( "home/index" );
+	}
+    
+    public function contact( )
+	{
+		$this->view( "home/contact" );
+	}
+
+	public function account( )
+	{
+		$this->view( "home/user/account" );
+	}
+}`
 
 <h2 id="core">core</h2>
 
