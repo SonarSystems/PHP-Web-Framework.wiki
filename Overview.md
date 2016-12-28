@@ -5,58 +5,26 @@ This page will cover the core folders in the root of this project.
 ## Contents
 
 1. <a href="#app">app</a>
-2. classes
-3. core
-4. db_backups
-5. elements
-6. libs
-7. public
-8. templates
+2. <a href="#classes">classes</a>
+3. <a href="#core">core</a>
+4. <a href="#db_backups">db_backups</a>
+5. <a href="#elements">elements</a>
+6. <a href="#libs">libs</a>
+7. <a href="#public">public</a>
+8. <a href="#templates">templates</a>
 
 <h2 id="app">app</h2>
-sdf
 
-sdf
+<h2 id="classes">classes</h2>
 
-sdf
-sd
-f
-sd
-f
-sd
-f
-sd
-f
-dsf
+<h2 id="core">core</h2>
 
-sdf
+<h2 id="db_backups">db_backups</h2>
 
-dsf
-s
-df
-s
-df
-ds
+<h2 id="elements">elements</h2>
 
-ds
-f
-ds
-f
-ds
-ds
+<h2 id="libs">libs</h2>
 
-sdf
-dsf
+<h2 id="public">public</h2>
 
-dsf
-dfs
-dsf
-ds
-f
-dfs
-dfs
-
-dsf
-dsf
-dfs
-
+<h2 id="templates">templates</h2>
