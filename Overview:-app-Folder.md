@@ -27,8 +27,8 @@ class Home extends Controller
 	{
 		$this->view( "home/index" );
 	}
-    
-        public function contact( )
+
+	public function contact( )
 	{
 		$this->view( "home/contact" );
 	}
