@@ -37,6 +37,23 @@ class Home extends Controller
 	{
 		$this->view( "home/user/account" );
 	}
+
+	public function profile( $userid = "" )
+	{
+		$model = $this->model( "UserProfile" );
+		$model->userid = $userid;
+                		
+		$this->view( "home/profile", ["userid" => $model->userid] );        
+	}
+
+	public function resetpassword( $code = "", $username = "" )
+	{
+		$model = $this->model( "ResetPassword" );
+		$model->resetCode = $code;
+		$model->username = $username;
+                		
+		$this->view( "home/user/resetpassword", ["code" => $model->resetCode, "username" => $model->username] );        
+	}
 }
 ```
 
@@ -74,6 +91,31 @@ This is an example of a separate URL method.
 
 **Example URL To Invoke Contact method**
 The user would have to visit http://www.website.com/home/contact to invoke this method.
+
+```
+public function profile( $userid = "" )
+{
+	$model = $this->model( "UserProfile" );
+	$model->userid = $userid;
+                		
+	$this->view( "home/profile", ["userid" => $model->userid] );        
+}
+```
+
+This is an example of catching/handling GET parameters from the URL. This method would have a single parameter which would be passed into a model that would handle the variable to be used with the view that this method points to.
+
+```
+public function resetpassword( $code = "", $username = "" )
+{
+	$model = $this->model( "ResetPassword" );
+	$model->resetCode = $code;
+	$model->username = $username;
+                		
+	$this->view( "home/user/resetpassword", ["code" => $model->resetCode, "username" => $model->username] );        
+}
+```
+
+This is a similar example to the previous one but catches/handles multiple GET parameters from the URL.
 
 <h2 id="core">core</h2>
 
