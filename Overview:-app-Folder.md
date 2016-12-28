@@ -73,7 +73,7 @@ class Home extends Controller
 
 The Class name must be the same as the file name without the .php extension and must extend the frameworks Controller class.
 
-<hr />
+***
 
 ```
 public function index( )
@@ -83,6 +83,8 @@ public function index( )
 ```
 
 This is the default page the user will be shown when visiting this controller.
+
+***
 
 ```
 public function contact( )
@@ -96,6 +98,8 @@ This is an example of a separate URL method.
 **Example URL To Invoke Contact method**
 The user would have to visit http://www.website.com/home/contact to invoke this method.
 
+***
+
 ```
 public function profile( $userid = "" )
 {
@@ -107,6 +111,8 @@ public function profile( $userid = "" )
 ```
 
 This is an example of catching/handling GET parameters from the URL. This method would have a single parameter which would be passed into a model that would handle the variable to be used with the view that this method points to.
+
+***
 
 ```
 public function resetpassword( $code = "", $username = "" )
