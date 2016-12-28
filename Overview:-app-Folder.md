@@ -112,6 +112,12 @@ public function profile( $userid = "" )
 
 This is an example of catching/handling GET parameters from the URL. This method would have a single parameter which would be passed into a model that would handle the variable to be used with the view that this method points to.
 
+```
+$model = $this->model( "UserProfile" );
+```
+
+This line is the model that would be stored inside the model folder which will handle GET input.
+
 ***
 
 ```
