@@ -17,6 +17,8 @@ Before the user can visit the website at least one class is required. By default
 ### Class Example
 
 ```
+<?php
+
 namespace SonarApp;
 
 class Home extends Controller
