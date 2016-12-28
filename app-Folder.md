@@ -40,6 +40,41 @@ class Home extends Controller
 }
 ```
 
+#### Class Example Explained
+
+```
+namespace SonarApp;
+```
+
+**You must use the SonarApp namespace for all controllers.**
+
+```
+class Home extends Controller
+```
+
+The Class name must be the same as the file name without the .php extension and must extend the frameworks Controller class.
+
+```
+public function index( )
+{
+	$this->view( "home/index" );
+}
+```
+
+This is the default page the user will be shown when visiting this controller.
+
+```
+public function contact( )
+{
+	$this->view( "home/contact" );
+}
+```
+
+This is an example of a separate URL method.
+
+**Example URL To Invoke Contact method**
+The user would have to visit http://www.website.com/home/contact to invoke this method.
+
 <h2 id="core">core</h2>
 
 <h2 id="init_php">init.php</h2>
