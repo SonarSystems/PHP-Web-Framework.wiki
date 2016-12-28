@@ -17,7 +17,7 @@ This page will cover the core folders in the root of this project.
 
 The contents of this folder contain the pages that the user will view.
 
-<a href="Overview:-app-Folder">Click here for more information about the **app** folder.</a>
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Overview:-app-Folder">Click here for more information about the **app** folder.</a>
 
 <h2 id="classes">classes</h2>
 
