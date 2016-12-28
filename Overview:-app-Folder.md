@@ -73,6 +73,8 @@ class Home extends Controller
 
 The Class name must be the same as the file name without the .php extension and must extend the frameworks Controller class.
 
+<hr />
+
 ```
 public function index( )
 {
