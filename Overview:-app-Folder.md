@@ -57,7 +57,7 @@ class Home extends Controller
 }
 ```
 
-#### Class Example Explained
+### Class Example Explained
 
 ```
 namespace SonarApp;
@@ -65,9 +65,7 @@ namespace SonarApp;
 
 **You must use the SonarApp namespace for all controllers.**
 
-
 ***
-
 
 ```
 class Home extends Controller
