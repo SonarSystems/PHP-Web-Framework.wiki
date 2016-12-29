@@ -159,6 +159,22 @@ protected $controller = "awesome";
 protected $controllerWithNamespace = "SonarApp\awesome";
 ```
 
+***
+
+If you want to change the default view(page) then change this variables:
+
+```
+protected $method = "index";
+```
+
+**Example:**
+
+If you want the default view to be 'MyView' then the above code will look like:
+
+```
+protected $method = "MyView";
+```
+
 <h2 id="init_php">init.php</h2>
 
 <h2 id="models">models</h2>
