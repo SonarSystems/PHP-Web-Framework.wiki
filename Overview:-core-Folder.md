@@ -10,6 +10,45 @@
 
 <h2>__CONFIGS</h2>
 
+This folder contains the websites configuration profiles.
+
+*** Creating A New Config
+
+***** Example Config
+
+```
+<?php
+
+$name = 'exampleConfig';
+
+$array = array(
+    'exampleData1' => 'Hello',
+    'exampleData2' => 'World'
+);
+```
+
+Name is used to access a particular config file. The array stores the configurations,'exampleData1' would return the data 'Hello'.
+
+Configuration usage is explained inside the Config class section of the wiki.
+
+*** BLOG_CONFIG.php
+
+This configuration file configures the following:
+
+```
+'blogPostsTableName' => 'blogposts',
+```
+
+This is name of the table where the blog's posts are stored inside the database.
+
+```
+'blogCommentsTableName' => 'blogcomments',
+```
+
+This is name of the table where the blog post's comments are stored inside the database.
+
+***
+
 <h2>FILES_TO_INCLUDE.php</h2>
 
 <h2>init.php</h2>
