@@ -14,7 +14,7 @@ This folder contains the websites configuration profiles.
 
 ### Creating A New Config
 
-###### Example Config
+#### Example Config
 
 ```
 <?php
@@ -31,7 +31,7 @@ Name is used to access a particular config file. The array stores the configurat
 
 Configuration usage is explained inside the Config class section of the wiki.
 
-**BLOG_CONFIG.php**
+##### BLOG_CONFIG.php
 
 This configuration file configures the following:
 
