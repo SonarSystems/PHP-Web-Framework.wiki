@@ -12,9 +12,9 @@
 
 This folder contains the websites configuration profiles.
 
-*** Creating A New Config
+### Creating A New Config
 
-***** Example Config
+###### Example Config
 
 ```
 <?php
