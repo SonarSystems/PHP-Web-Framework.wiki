@@ -31,7 +31,7 @@ Name is used to access a particular config file. The array stores the configurat
 
 Configuration usage is explained inside the Config class section of the wiki.
 
-##### BLOG_CONFIG.php
+#### BLOG_CONFIG.php
 
 ```
 $name = 'blog';
@@ -55,7 +55,7 @@ This is name of the table where the blog's posts are stored inside the database.
 
 This is name of the table where the blog post's comments are stored inside the database.
 
-##### COOKIE_CONFIG.php
+#### COOKIE_CONFIG.php
 
 ```
 $name = 'remember';
@@ -79,7 +79,7 @@ This is name of the website's cookie.
 
 This is expiration time in seconds for the websites cookie.
 
-##### DB_CONFIG.php
+#### DB_CONFIG.php
 
 ```
 $name = 'mysql';
@@ -127,7 +127,7 @@ This is the password required to login into your database..
 
 This is the name of the database you want to connect to.
 
-##### FORUM_CONFIG.php
+#### FORUM_CONFIG.php
 
 ```
 $name = 'forum';
