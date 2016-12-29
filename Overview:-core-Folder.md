@@ -33,13 +33,15 @@ Configuration usage is explained inside the Config class section of the wiki.
 
 ##### BLOG_CONFIG.php
 
-This configuration file configures the following:<br /><br />
+This configuration file configures the following:
 
 ```
 'blogPostsTableName' => 'blogposts',
 ```
 
 This is name of the table where the blog's posts are stored inside the database.
+
+***
 
 ```
 'blogCommentsTableName' => 'blogcomments',
