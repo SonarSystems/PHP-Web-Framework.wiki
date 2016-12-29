@@ -191,6 +191,262 @@ This is name of the table where the forum's question likes are tracked inside th
 
 This is name of the table where the forum question favourites are stored inside the database.
 
+#### META_CONFIG.php
+
+This file contains all the websites meta tag information.
+
+***
+
+```
+$name = 'meta';
+```
+
+To access this configuration file use the name 'meta'.
+
+***
+
+```
+'charset' => 'UTF-8'
+```
+
+This is the character set of the website.
+
+***
+
+```
+'author' => 'Author Name'
+```
+
+This is name of the website's author.
+
+***
+
+```
+'description' => 'Description Of This Website'
+```
+
+This is website's description.
+
+***
+
+```
+'keywords' => array(
+    '1',
+    '2',
+    '3',
+    '4',
+    '5'
+)
+```
+
+These are the keywords of the website to help SEO.
+
+#### SECURITY_CONFIG.php
+
+This file is designed to include several different security configurations.
+
+***
+
+```
+$name = 'security';
+```
+
+To access this configuration file use the name 'security'.
+
+***
+
+```
+'GooglereCAPTCHA' => array(
+    'sitekey' => 'insertSiteKeyHere',
+    'secretkey' => 'insertSecretKeyHere'
+)
+```
+
+These are credentials for Google's ReCAPTCHA plugin.
+
+#### SESSION_CONFIG.php
+
+```
+$name = 'session';
+```
+
+To access this configuration file use the name 'session'.
+
+***
+
+```
+'sessionName' => 'user'
+```
+
+This is the PHP session name for the user.
+
+***
+
+```
+'tokenName' => 'token'
+```
+
+This is the token name for the user.
+
+#### SOCIAL_CONFIG.php
+
+```
+$name = 'social';
+```
+
+To access this configuration file use the name 'social'.
+
+***
+
+```
+'tableNames' => array(
+    'google' => 'google_users',
+    'facebook' => 'facebook_users'
+)
+```
+
+These are the table names for where the users social login details will be stored inside the database.
+
+***
+
+```
+'isEnabled' => array(
+    'google' => true,
+    'facebook' => true
+)
+```
+
+These are toggles for the different social logins your website uses.
+
+***
+
+```
+'keys' => array(
+    'google' => array(
+        'id' => "",
+        'secret' => ""
+    ),
+    'facebook' => array(
+        'id' => "",
+        'secret' => ""
+    )
+)
+```
+
+These are the credentials for the social logins.
+
+#### USERS_CONFIG.php
+
+```
+$name = 'users';
+```
+
+To access this configuration file use the name 'users'.
+
+***
+
+```
+'usersTableName' => 'users'
+```
+
+This is name of the table where the users's details are stored inside the database.
+
+***
+
+```
+'usersSessionsTableName' => 'users_sessions'
+```
+
+This is name of the table where the users's login sessions are stored inside the database.
+
+***
+
+```
+'usersResetPasswordTableName' => 'users_password_reset'
+```
+
+This is name of the table where the users's reset attempts are stored inside the database.
+
+***
+
+```
+'userPrivilegesTableName' => 'userprivileges'
+```
+
+This is name of the table where the users's privilege id's are stored inside the database.
+
+***
+
+```
+'passwordResetExpiration' => 60 * 60 * 24 * 2
+```
+
+This is the amount of time the reset password email link is valid for.
+
+#### WEBSITE_CONFIG.php
+
+```
+$name = 'website';
+```
+
+To access this configuration file use the name 'website'.
+
+***
+
+```
+'debug' => true
+```
+
+This is a toggle for debug mode, should be disabled when releasing the website to the public/client base.
+
+***
+
+```
+'version' => '1'
+```
+
+This is the website's version and is recommended to be updated with every new/updated website release.
+
+***
+
+```
+'title' => 'Awesome Site Title'
+```
+
+This is the website title that appears as the tab name in a web browser.
+
+***
+
+```
+'contactEmailAddress' => 'contact@domain.com'
+```
+
+This is a default contact email that can be easily updated and used throughout your website.
+
+***
+
+```
+'contactName' => 'Name'
+```
+
+This is a default contact name that can be easily updated and used throughout your website, usually used in conjunction with the 'contactEmailAddress'.
+
+***
+
+```
+'root' => dirname( $_SERVER["SCRIPT_NAME"] )
+```
+
+This is the websites root which is calculated dynamically and shouldn't be changed.
+
+***
+
+```
+'domainName' => $_SERVER['HTTP_HOST']
+```
+
+This is the webites domain name which is dynamically calculated and shouldn't be changed.
+
 
 <h2>FILES_TO_INCLUDE.php</h2>
 
