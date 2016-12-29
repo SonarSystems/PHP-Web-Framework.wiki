@@ -150,7 +150,7 @@ protected $controller = "home";
 protected $controllerWithNamespace = "SonarApp\home";
 ```
 
-**For Example:**
+**Example:**
 
 If you want the default controller to be 'awesome' then the above code will look like:
 
