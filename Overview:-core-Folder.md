@@ -437,7 +437,7 @@ This is a default contact name that can be easily updated and used throughout yo
 'root' => dirname( $_SERVER["SCRIPT_NAME"] )
 ```
 
-This is the websites root which is calculated dynamically and shouldn't be changed.
+This is the websites root which is calculated dynamically and **shouldn't be changed**.
 
 ***
 
@@ -445,7 +445,7 @@ This is the websites root which is calculated dynamically and shouldn't be chang
 'domainName' => $_SERVER['HTTP_HOST']
 ```
 
-This is the webites domain name which is dynamically calculated and shouldn't be changed.
+This is the webites domain name which is dynamically calculated and **shouldn't be changed**.
 
 
 <h2>FILES_TO_INCLUDE.php</h2>
