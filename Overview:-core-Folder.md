@@ -33,8 +33,7 @@ Configuration usage is explained inside the Config class section of the wiki.
 
 ##### BLOG_CONFIG.php
 
-This configuration file configures the following:
-
+This configuration file configures the following:<br />
 
 ```
 'blogPostsTableName' => 'blogposts',
