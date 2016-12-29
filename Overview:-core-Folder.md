@@ -2,13 +2,13 @@
 
 ## Contents
 
-1. <a href="#CONFIGS">__CONFIGS</a>
+1. <a href="#configs">__CONFIGS</a>
 2. <a href="#FILES_TO_INCLUDE_php">FILES_TO_INCLUDE.php</a>
 3. <a href="#init_php">init.php</a>
 4. <a href="#LIBS_TO_INCLUDE_php">LIBS_TO_INCLUDE.php</a>
 5. <a href="#misc">misc</a>
 
-<h2 id="CONFIGS">__CONFIGS</h2>
+<h2 id="configs">__CONFIGS</h2>
 
 <h2 id="FILES_TO_INCLUDE_php">FILES_TO_INCLUDE.php</h2>
 
