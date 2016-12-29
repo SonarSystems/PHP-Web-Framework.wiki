@@ -35,6 +35,7 @@ Configuration usage is explained inside the Config class section of the wiki.
 
 This configuration file configures the following:
 
+
 ```
 'blogPostsTableName' => 'blogposts',
 ```
