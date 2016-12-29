@@ -177,6 +177,32 @@ protected $method = "MyView";
 
 <h2 id="init_php">init.php</h2>
 
+This file includes the code from the core folder and is used within the index.php file inside of the public directory.
+
 <h2 id="models">models</h2>
 
+Models allow the usage of GET variables from the URL.
+
+### Model Example
+
+```
+<?php
+
+namespace SonarApp;
+
+class ResetPassword
+{
+	public $resetCode = null;
+	public $username = null;
+}
+```
+
+The Model class name needs to be the same as the file name (minus the .php postfix) which in turn is the same as the Model called from the controller.
+
+The variables inside should be named the same as the variables passed through to the Model from the controller. By default they should be assigned null but a specific default value can be used.
+
 <h2 id="views">views</h2>
+
+A view is the page the user would see. The name and path should be the same as the name and path used within the controller but with the postfix .php.
+
+All views will automatically include the HEADER and FOOTER element pages.
