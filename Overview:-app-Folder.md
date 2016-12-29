@@ -135,6 +135,30 @@ This is a similar example to the previous one but catches/handles multiple GET p
 
 <h2 id="core">core</h2>
 
+### app.php
+
+app.php handles the URL the user visits and the routing behind it to provide the requested view(page).
+
+There is no need to modify this file. But you can easily override some variables to replace the default controller and method(view) that is used if none are provided, or if the provided controller or method(view) are invalid.
+
+***
+
+If you want to change the default controller then change these 2 variables:
+
+```
+protected $controller = "home";
+protected $controllerWithNamespace = "SonarApp\home";
+```
+
+**For Example:**
+
+If you want the default controller to be 'awesome' then the above code will look like:
+
+```
+protected $controller = "awesome";
+protected $controllerWithNamespace = "SonarApp\awesome";
+```
+
 <h2 id="init_php">init.php</h2>
 
 <h2 id="models">models</h2>
