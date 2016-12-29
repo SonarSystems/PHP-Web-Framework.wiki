@@ -33,7 +33,13 @@ Configuration usage is explained inside the Config class section of the wiki.
 
 ##### BLOG_CONFIG.php
 
-This configuration file configures the following:
+```
+$name = 'blog';
+```
+
+To access this configuration file use the name 'blog'.
+
+***
 
 ```
 'blogPostsTableName' => 'blogposts',
