@@ -465,7 +465,7 @@ This code includes a CSS file onto all of the pages/views called index.css.
 
 **Do no put the .css extension, it is automatically added.**
 
-The number one refers to the version number, increasing/changing this will force browsers to reload the file helping prevent caching problems.
+The number **1** refers to the version number, increasing/changing this will force browsers to reload the file helping prevent caching problems.
 
 ### Adding An Extra CSS File Example
 
