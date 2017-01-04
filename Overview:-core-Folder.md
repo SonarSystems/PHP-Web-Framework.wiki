@@ -602,4 +602,48 @@ $JS_LOCAL_LIBS = array
 );
 ```
 
+***
+
+### This framework has several built in libraries which maybe hosted locally or externally via a CDN, these can be enabled very easily at anytime. Below is an example of the array of built in libraries that can be enabled:
+
+```
+$LIBS_BUILT_IN = array
+(
+    array( "jQuery-V3-1-0", 0 ),
+    array( "jQuery-V2-2-4", 0 ),
+    array( "jQuery-V1-12-4", 0 ),
+    
+    array( "Bootstrap-V3-3-7", 0 ),
+    
+    array( "Skeleton-V2-0-4", 0 ),
+    
+    array( "Foundation-V6-2-3", 0 ),
+    
+    array( "W3.CSS", 0 ),
+    
+    array( "Materialize-V0-97-7", 0 )
+);
+```
+
+To enable a library, simply change the 0 next to it, to a 1. For example if you wanted to enable **W3.CSS**, the above code will now look like this:
+
+```
+$LIBS_BUILT_IN = array
+(
+    array( "jQuery-V3-1-0", 0 ),
+    array( "jQuery-V2-2-4", 0 ),
+    array( "jQuery-V1-12-4", 0 ),
+    
+    array( "Bootstrap-V3-3-7", 0 ),
+    
+    array( "Skeleton-V2-0-4", 0 ),
+    
+    array( "Foundation-V6-2-3", 0 ),
+    
+    array( "W3.CSS", 1 ),
+    
+    array( "Materialize-V0-97-7", 0 )
+);
+```
+
 <h2>misc</h2>
