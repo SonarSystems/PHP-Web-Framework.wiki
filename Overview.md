@@ -33,9 +33,7 @@ The contents of this folder handle the initialisation of this framework along th
 
 <h2 id="db_backups">db_backups</h2>
 
-This folder will be empty and is intended for the developer to store database backups/schemas.
-
-Click here for more information about the **db_backups** folder.
+This folder will be empty and is intended for the developer to store their own site's database backups/schemas.
 
 <h2 id="elements">elements</h2>
 
