@@ -469,10 +469,37 @@ The number **1** refers to the version number, increasing/changing this will for
 
 ### Adding An Extra CSS File Example
 
-If I wanted to include a file called **helloWorld.css** with a version number of 23, the above code will now look like this.
+If I wanted to include a file called **helloWorld.css** with a version number of 66, the above code will now look like this.
 
 ```
 $CSS_INTERNAL_FILES = array
+(
+    array( "index", "1" ),
+    array( "helloWorld", "66" )
+);
+```
+
+***
+
+```
+$JS_INTERNAL_FILES = array
+(
+    array( "index", "1" )
+);
+```
+
+This code includes a JavaScript file onto all of the pages/views called index.js.
+
+**Do no put the .js extension, it is automatically added.**
+
+The number **1** refers to the version number, increasing/changing this will force browsers to reload the file helping prevent caching problems.
+
+### Adding An Extra JavaScript File Example
+
+If I wanted to include a file called **helloWorld.js** with a version number of 66, the above code will now look like this.
+
+```
+$JS_INTERNAL_FILES = array
 (
     array( "index", "1" ),
     array( "helloWorld", "23" )
