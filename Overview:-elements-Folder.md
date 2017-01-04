@@ -2,9 +2,9 @@
 
 ## Contents
 
-1. <a href="#controllers">FOOTER.php</a>
-2. <a href="#core">HEADER.php</a>
-3. <a href="#init_php">SUB Folder</a>
+1. <a href="#headerphp">FOOTER.php</a>
+2. <a href="#footerphp">HEADER.php</a>
+3. <a href="#sub-folder">SUB Folder</a>
 
 <h2>FOOTER.php</h2>
 
