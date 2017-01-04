@@ -649,3 +649,7 @@ $LIBS_BUILT_IN = array
 ```
 
 <h2>misc</h2>
+
+This folder contains the following files:
+
+* BUILT_IN_LIBS.php - this is all the files that the built in libraries from the LIBS_TO_INCLUDE.php file requires. There is no need to modify this unless you are adding a new built in library.
