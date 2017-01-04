@@ -452,6 +452,8 @@ This is the webites domain name which is dynamically calculated and **shouldn't 
 
 This file allows you to include any CSS and JavaScript files you have created yourself and added to public/css and   public/js respectively.
 
+***
+
 ### CSS Files
 
 ```
@@ -478,6 +480,8 @@ $CSS_INTERNAL_FILES = array
     array( "helloWorld", "66" )
 );
 ```
+
+***
 
 ### JavaScript Files
 
