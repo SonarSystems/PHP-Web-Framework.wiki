@@ -604,7 +604,9 @@ $JS_LOCAL_LIBS = array
 
 ***
 
-### This framework has several built in libraries which maybe hosted locally or externally via a CDN, these can be enabled very easily at anytime. Below is an example of the array of built in libraries that can be enabled:
+### Built In Libraries
+
+This framework has several built in libraries which maybe hosted locally or externally via a CDN, these can be enabled very easily at anytime. Below is an example of the array of built in libraries that can be enabled:
 
 ```
 $LIBS_BUILT_IN = array
