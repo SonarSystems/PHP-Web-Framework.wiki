@@ -467,7 +467,7 @@ This code includes a CSS file onto all of the sites pages called index.css.
 
 The number one refers to the version number, increasing/changing this will force browsers to reload the file helping prevent caching problems.
 
-*** Adding An Extra CSS File Example
+### Adding An Extra CSS File Example
 
 If I wanted to include a file called **helloWorld.css** with a version number of 23, the above code will now look like this.
 
