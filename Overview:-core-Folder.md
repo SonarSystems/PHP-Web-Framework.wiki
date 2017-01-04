@@ -512,6 +512,94 @@ $JS_INTERNAL_FILES = array
 
 <h2>init.php</h2>
 
+This file is used to setup the framework, there is no need to modify any code within here to use the framework.
+
 <h2>LIBS_TO_INCLUDE.php</h2>
+
+This file allows the inclusion of internally and externally hosted CSS and JavaScript libraries such as Bootstrap. The reason you would want to use this file instead of FILES_TO_INCLUDE.php for internal files is that it allows more flexibility for information such as element attributes like integrity for example.
+
+This file also includes built in libraries which can easily be enabled.
+
+### CSS Files
+
+To include an external CSS library add it to the following code:
+
+```
+$CSS_CDN_LIBS = array
+(
+    
+);
+```
+
+If you wanted to add the following Bootstrap CSS file <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous" />, the above code will look like this:
+
+```
+$CSS_CDN_LIBS = array
+(
+    '<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous" />'
+);
+```
+
+***
+
+To include an internal CSS library add it to the following code:
+
+```
+$CSS_LOCAL_LIBS = array
+(
+    
+);
+```
+
+If you wanted to add the following Bootstrap CSS file <link rel="stylesheet" href="css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous" />, the above code will look like this:
+
+```
+$CSS_LOCAL_LIBS = array
+(
+    '<link rel="stylesheet" href="css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous" />'
+);
+```
+
+***
+
+### JavaScript Files
+
+To include an external JavaScript library add it to the following code:
+
+```
+$JS_CDN_LIBS = array
+(
+    
+);
+```
+
+If you wanted to add the following Bootstrap JavaScript file <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>, the above code will look like this:
+
+```
+$JS_CDN_LIBS = array
+(
+    '<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>'
+);
+```
+
+***
+
+To include an internal JavaScript library add it to the following code:
+
+```
+$JS_LOCAL_LIBS = array
+(
+    
+);
+```
+
+If you wanted to add the following Bootstrap JavaScript file <script src="js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>, the above code will look like this:
+
+```
+$JS_LOCAL_LIBS = array
+(
+    '<script src="js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>'
+);
+```
 
 <h2>misc</h2>
