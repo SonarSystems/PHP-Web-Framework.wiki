@@ -450,6 +450,35 @@ This is the webites domain name which is dynamically calculated and **shouldn't 
 
 <h2>FILES_TO_INCLUDE.php</h2>
 
+This file allows you to include any CSS and JavaScript files you have created yourself and added to public/css and   public/js respectively.
+
+***
+
+```
+$CSS_INTERNAL_FILES = array
+(
+    array( "index", "1" )
+);
+```
+
+This code includes a CSS file onto all of the sites pages called index.css.
+
+**Do no put the .css extension, it is automatically added.**
+
+The number one refers to the version number, increasing/changing this will force browsers to reload the file helping prevent caching problems.
+
+*** Adding An Extra CSS File Example
+
+If I wanted to include a file called **helloWorld.css** with a version number of 23, the above code will now look like this.
+
+```
+$CSS_INTERNAL_FILES = array
+(
+    array( "index", "1" ),
+    array( "helloWorld", "23" )
+);
+```
+
 <h2>init.php</h2>
 
 <h2>LIBS_TO_INCLUDE.php</h2>
