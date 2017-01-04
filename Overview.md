@@ -23,13 +23,13 @@ The contents of this folder contain the pages that the user will view.
 
 The contents of this folder contain the core classes of the PHP Web Framework.
 
-Click here for more information about the **classes** folder.
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Overview:-classes-Folder">Click here for more information about the **classes** folder.</a>
 
 <h2 id="core">core</h2>
 
 The contents of this folder handle the initialisation of this framework along the the frameworks configuration files.
 
-Click here for more information about the **core** folder.
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Overview:-core-Folder">Click here for more information about the **core** folder.</a>
 
 <h2 id="db_backups">db_backups</h2>
 
