@@ -461,7 +461,7 @@ $CSS_INTERNAL_FILES = array
 );
 ```
 
-This code includes a CSS file onto all of the sites pages called index.css.
+This code includes a CSS file onto all of the pages/views called index.css.
 
 **Do no put the .css extension, it is automatically added.**
 
