@@ -3,7 +3,7 @@
 
 ## Contents
 
-1. <a href="#Blog_php">Blog.php</a>
+1. <a href="#blogphp">Blog.php</a>
 2. <a href="#Comments_php">Comments.php</a>
 3. <a href="#Config_php">Config.php</a>
 4. <a href="#Cookie_php">Cookie.php</a>
@@ -22,3 +22,9 @@
 17. <a href="#Token_php">Token.php</a>
 18. <a href="#User_php">User.php</a>
 19. <a href="#Validate_php">Validate.php</a>
+
+<h2>Blog.php</h2>
+
+This class contains the methods to interact with a simple blog system, similar to <a href="https://www.snap.com/en-US/news/">Snapchat's blog</a>.
+
+<a href="">Click here to learn about the methods in this class.</a>
