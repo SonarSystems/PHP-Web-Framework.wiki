@@ -12,15 +12,23 @@ This folder contains all the libraries that are hosted internally that the frame
 
 This library is used to authenticate users to prevent bots from accessing the site and flooding it with traffic.
 
-**Version:** 1.1.2<br />
+**Version Used In This Framework:** 1.1.2<br />
 **GitHub Link:** <a href="https://github.com/google/recaptcha">https://github.com/google/recaptcha</a><br />
 **Main Website Link:** <a href="https://www.google.com/recaptcha/">https://www.google.com/recaptcha/</a><br />
 **Wikipedia Link:** <a href="https://en.wikipedia.org/wiki/ReCAPTCHA">https://en.wikipedia.org/wiki/ReCAPTCHA</a><br />
 
 <h2>hybridauth</h2>
 
-This library is used to provide social login functionality within the existing user system
+This library is used to provide social login functionality within the existing user system.
+
+**Version Used In This Framework:** 2.7.0<br />
+**GitHub Link:** <a href="https://github.com/hybridauth/hybridauth">https://github.com/hybridauth/hybridauth</a><br />
+**Main Website Link:** <a href="http://hybridauth.github.io/hybridauth/">http://hybridauth.github.io/hybridauth/</a><br />
 
 <h2>PHPMailer</h2>
 
 This library is used to provide a better mailing system.
+
+**Version Used In This Framework:** 5.2.16<br />
+**GitHub Link:** <a href="https://github.com/PHPMailer/PHPMailer">https://github.com/PHPMailer/PHPMailer</a><br />
+**Main Website Link:** <a href="http://phpmailer.worxware.com/">http://phpmailer.worxware.com/</a><br />
