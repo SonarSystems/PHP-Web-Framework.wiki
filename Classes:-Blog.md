@@ -30,8 +30,8 @@ This method inserts a post into the database.
 $blog->InsertPost( $title, $highlight, $body )
 ```
 
-**$title** is the heading/title of the blog post.<br />
-**$highlight** is a highlight which can be used to feature a blog post. Can be left empty like so "".
+**$title** is the heading/title of the blog post.<br /><br />
+**$highlight** is a highlight which can be used to feature a blog post. Can be left empty like so "".<br /><br />
 **$body** is the main part of the blog post.
 
 <h2>GetAllPosts</h2>
@@ -44,5 +44,5 @@ This method retrieves all the blog posts from the database.
 $blog->GetAllPosts( $order, $forceLoad = true );
 ```
 
-**$order** is how you would like to order the posts, either by ascending or descending order using the following parameters "asc" or "desc" respectively.<br />
+**$order** is how you would like to order the posts, either by ascending or descending order using the following parameters "asc" or "desc" respectively.<br /><br />
 **$forceLoad** is whether or not you want to retrieve the posts from the database again. By default it is set to true forcing the retrieval of posts from the database every time.
