@@ -27,4 +27,4 @@
 
 This class contains the methods to interact with a simple blog system, similar to <a href="https://www.snap.com/en-US/news/">Snapchat's blog</a>.
 
-<a href="">Click here to learn about the methods in this class.</a>
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Blog">Click here to learn about the methods in this class.</a>
