@@ -12,6 +12,11 @@ This folder contains all the libraries that are hosted internally that the frame
 
 This library is used to authenticate users to prevent bots from accessing the site and flooding it with traffic.
 
+Version: 1.1.2
+GitHub Link: <a href="https://github.com/google/recaptcha">https://github.com/google/recaptcha</a>
+Main Website Link: <a href="https://www.google.com/recaptcha/">https://www.google.com/recaptcha/</a>
+Wikipedia Link: <a href="https://en.wikipedia.org/wiki/ReCAPTCHA">https://en.wikipedia.org/wiki/ReCAPTCHA</a>
+
 <h2>hybridauth</h2>
 
 This library is used to provide social login functionality within the existing user system
