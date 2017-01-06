@@ -32,7 +32,7 @@ $blog->InsertPost( $title, $highlight, $body )
 
 **$title** is the heading/title of the blog post.<br /><br />
 **$highlight** is a highlight which can be used to feature a blog post. Can be left empty like so "".<br /><br />
-**$body** is the main part of the blog post.
+**$body** is the main text of the blog post.
 
 <h2>GetAllPosts</h2>
 
