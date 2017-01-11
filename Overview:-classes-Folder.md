@@ -46,3 +46,9 @@ This class contains the methods to retrieve the settings inside of the configura
 This class contains the methods to manipulate browser cookies.
 
 <a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Cookie">Click here to learn about the methods in this class.</a>
+
+<h2>Hash.php</h2>
+
+This class contains the methods to create secure hashes.
+
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Hash">Click here to learn about the methods in this class.</a>
