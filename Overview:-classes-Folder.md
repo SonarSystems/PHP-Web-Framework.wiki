@@ -28,3 +28,9 @@
 This class contains the methods to interact with a simple blog system, similar to <a href="https://www.snap.com/en-US/news/">Snapchat's blog</a>.
 
 <a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Blog">Click here to learn about the methods in this class.</a>
+
+<h2>Comments.php</h2>
+
+This class contains the methods to implement a commenting system on a post/pages</a>.
+
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Comments">Click here to learn about the methods in this class.</a>
