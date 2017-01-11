@@ -6,22 +6,22 @@
 1. <a href="#blogphp">Blog.php</a>
 2. <a href="#commentsphp">Comments.php</a>
 3. <a href="#configphp">Config.php</a>
-4. <a href="#Cookie_php">Cookie.php</a>
-5. <a href="#DB_php">DB.php</a>
-6. <a href="#Email_php">Email.php</a>
-7. <a href="#Error_php">Error.php</a>
-8. <a href="#Forum_php">Forum.php</a>
-9. <a href="#Hash_php">Hash.php</a>
-10. <a href="#Input_php">Input.php</a>
-11. <a href="#Misc_php">Misc.php</a>
-12. <a href="#Path_php">Path.php</a>
-13. <a href="#ReCAPTCHA_php">ReCAPTCHA.php</a>
-14. <a href="#Redirect_php">Redirect.php</a>
-15. <a href="#Session_php">Session.php</a>
-16. <a href="#Time_php">Time.php</a>
-17. <a href="#Token_php">Token.php</a>
-18. <a href="#User_php">User.php</a>
-19. <a href="#Validate_php">Validate.php</a>
+4. <a href="#cookiephp">Cookie.php</a>
+5. <a href="#dbphp">DB.php</a>
+6. <a href="#emailphp">Email.php</a>
+7. <a href="#errorphp">Error.php</a>
+8. <a href="#forumphp">Forum.php</a>
+9. <a href="#hashphp">Hash.php</a>
+10. <a href="#inputphp">Input.php</a>
+11. <a href="#miscphp">Misc.php</a>
+12. <a href="#pathphp">Path.php</a>
+13. <a href="#recaptchaphp">ReCAPTCHA.php</a>
+14. <a href="#redirectphp">Redirect.php</a>
+15. <a href="#sessionphp">Session.php</a>
+16. <a href="#timephp">Time.php</a>
+17. <a href="#tokenphp">Token.php</a>
+18. <a href="#userphp">User.php</a>
+19. <a href="#validatephp">Validate.php</a>
 
 <h2>Blog.php</h2>
 
