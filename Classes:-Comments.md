@@ -12,7 +12,7 @@ This class extends the **__Error** class which provides an easy to use error sys
 4. <a href="#getcommentsforpostid">GetCommentsForPostID</a>
 5. <a href="#getcommentsforuserid">GetCommentsForUserID</a>
 6. <a href="#getcommentsforparentid">GetCommentsForParentID</a>
-7. <a href="#getcommentsforid">GetCommentsForID</a>
+7. <a href="#getcommentforid">GetCommentForID</a>
 8. <a href="#count">Count</a>
 9. <a href="#insertcomment">InsertComment</a>
 10. <a href="#editcomment">EditComment</a>
