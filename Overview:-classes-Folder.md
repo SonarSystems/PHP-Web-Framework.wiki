@@ -40,3 +40,9 @@ This class contains the methods to implement a commenting system on a post/pages
 This class contains the methods to retrieve the settings inside of the configuration files.
 
 <a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Config">Click here to learn about the methods in this class.</a>
+
+<h2>Cookie.php</h2>
+
+This class contains the methods to manipulate browser cookies.
+
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Cookie">Click here to learn about the methods in this class.</a>
