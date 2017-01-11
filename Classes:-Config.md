@@ -1,6 +1,6 @@
 # Config Class
 
-This class provides commenting functionality to access the configuration files. The class method(s) are static so does not an object for usage.
+This class provides commenting functionality to access the configuration files. The class method(s) are static so does not need an object for usage.
 
 ## Contents
 
