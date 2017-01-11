@@ -4,8 +4,8 @@
 ## Contents
 
 1. <a href="#blogphp">Blog.php</a>
-2. <a href="#Comments_php">Comments.php</a>
-3. <a href="#Config_php">Config.php</a>
+2. <a href="#commentsphp">Comments.php</a>
+3. <a href="#configphp">Config.php</a>
 4. <a href="#Cookie_php">Cookie.php</a>
 5. <a href="#DB_php">DB.php</a>
 6. <a href="#Email_php">Email.php</a>
