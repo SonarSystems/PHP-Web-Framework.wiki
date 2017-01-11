@@ -1,0 +1,27 @@
+# Config Class
+
+This class provides commenting functionality to access the configuration files. The class method are static so does not an object for usage.
+
+## Contents
+
+1. <a href="#get">Get</a>
+
+<h2>Get</h2>
+
+This simply constructs the class.
+
+### Example Usage:
+
+```
+Sonar\Config::Get( $path = null );
+```
+
+**$path** is the configuration you would like to get.<br /><br />
+
+### Example Usage
+
+```
+Config::get( "mysql/enabled" );
+```
+
+This would retrieve the data for **enabled** which is part of the **mysql** configuration
