@@ -8,7 +8,7 @@ This class provides commenting functionality to access the configuration files. 
 
 <h2>Get</h2>
 
-This simply constructs the class.
+This method retrieves data for a particular configuration.
 
 ### Example Usage:
 
