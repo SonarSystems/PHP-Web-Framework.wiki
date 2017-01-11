@@ -31,6 +31,12 @@ This class contains the methods to interact with a simple blog system, similar t
 
 <h2>Comments.php</h2>
 
-This class contains the methods to implement a commenting system on a post/pages</a>.
+This class contains the methods to implement a commenting system on a post/pages.
 
 <a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Comments">Click here to learn about the methods in this class.</a>
+
+<h2>Config.php</h2>
+
+This class contains the methods to retrieve the settings inside of the configuration files.
+
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Config">Click here to learn about the methods in this class.</a>
