@@ -18,10 +18,8 @@ Sonar\Config::Get( $path = null );
 
 **$path** is the configuration you would like to get.<br /><br />
 
-### Example Usage
-
 ```
-Config::get( "mysql/enabled" );
+Sonar\Config::get( "mysql/enabled" );
 ```
 
 This would retrieve the data for **enabled** which is part of the **mysql** configuration
