@@ -8,21 +8,21 @@ This class extends the **__Error** class which provides an easy to use error sys
 
 1. <a href="#constructor">Constructor</a>
 2. <a href="#setmaxnestinglevel">SetMaxNestingLevel</a>
-4. <a href="#getmaxnestinglevel">GetMaxNestingLevel</a>
-7. <a href="#getcommentsforpostid">GetCommentsForPostID</a>
-8. <a href="#getcommentsforuserid">GetCommentsForUserID</a>
-9. <a href="#getcommentsforparentid">GetCommentsForParentID</a>
-10. <a href="#getcommentsforid">GetCommentsForID</a>
-11. <a href="#count">Count</a>
-12. <a href="#insertcomment">InsertComment</a>
-13. <a href="#editcomment">EditComment</a>
-14. <a href="#iscommentliked">IsCommentLiked</a>
-15. <a href="#iscommentdisliked">IsCommentDisliked</a>
-16. <a href="#likecomment">LikeComment</a>
-17. <a href="#dislikecomment">DislikeComment</a>
-18. <a href="#countcommentlikes">CountCommentLikes</a>
-19. <a href="#countcommentdislikes">CountCommentDislikes</a>
-20. <a href="#countcommentoveralllikes">CountCommentOverallLikes</a>
+3. <a href="#getmaxnestinglevel">GetMaxNestingLevel</a>
+4. <a href="#getcommentsforpostid">GetCommentsForPostID</a>
+5. <a href="#getcommentsforuserid">GetCommentsForUserID</a>
+6. <a href="#getcommentsforparentid">GetCommentsForParentID</a>
+7. <a href="#getcommentsforid">GetCommentsForID</a>
+8. <a href="#count">Count</a>
+9. <a href="#insertcomment">InsertComment</a>
+10. <a href="#editcomment">EditComment</a>
+11. <a href="#iscommentliked">IsCommentLiked</a>
+12. <a href="#iscommentdisliked">IsCommentDisliked</a>
+13. <a href="#likecomment">LikeComment</a>
+14. <a href="#dislikecomment">DislikeComment</a>
+15. <a href="#countcommentlikes">CountCommentLikes</a>
+16. <a href="#countcommentdislikes">CountCommentDislikes</a>
+17. <a href="#countcommentoveralllikes">CountCommentOverallLikes</a>
 
 <h2>Constructor</h2>
 
