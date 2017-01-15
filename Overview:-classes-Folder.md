@@ -47,6 +47,18 @@ This class contains the methods to manipulate browser cookies.
 
 <a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Cookie">Click here to learn about the methods in this class.</a>
 
+<h2>DB.php</h2>
+
+This class contains the methods to manipulate the database.
+
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-DB">Click here to learn about the methods in this class.</a>
+
+<h2>Email.php</h2>
+
+This class contains the methods to send emails using the PHPMailer framework.
+
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Email">Click here to learn about the methods in this class.</a>
+
 <h2>Hash.php</h2>
 
 This class contains the methods to create secure hashes.
