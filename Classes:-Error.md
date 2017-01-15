@@ -20,7 +20,7 @@ This method adds an error to the error log.
 ### Usage
 
 ```
-$email->AddError( $error );
+$this->AddError( $error );
 ```
 
 **$error** is the error to add.
@@ -28,7 +28,7 @@ $email->AddError( $error );
 ### Example
 
 ```
-$email->AddError( "This is an example error." );
+$this->AddError( "This is an example error." );
 ```
 
 <h2>Errors</h2>
@@ -38,7 +38,7 @@ This method returns all of the errors that have been added into the log.
 ### Usage
 
 ```
-$email->Errors( );
+$this->Errors( );
 ```
 
 <h2>Passed</h2>
@@ -48,5 +48,5 @@ This method returns true if there no significant errors and false if there are. 
 ### Usage
 
 ```
-$email->Passed( );
+$this->Passed( );
 ```
