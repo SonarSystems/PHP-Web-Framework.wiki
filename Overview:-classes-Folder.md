@@ -59,6 +59,12 @@ This class contains the methods to send emails using the PHPMailer framework.
 
 <a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Email">Click here to learn about the methods in this class.</a>
 
+<h2>Error.php</h2>
+
+This class contains the methods to log errors.
+
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Error">Click here to learn about the methods in this class.</a>
+
 <h2>Hash.php</h2>
 
 This class contains the methods to create secure hashes.
