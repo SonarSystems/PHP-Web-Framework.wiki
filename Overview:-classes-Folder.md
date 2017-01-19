@@ -76,3 +76,9 @@ This class contains the methods to build a forum.
 This class contains the methods to create secure hashes.
 
 <a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Hash">Click here to learn about the methods in this class.</a>
+
+<h2>Input.php</h2>
+
+This class contains the methods to handle input.
+
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Input">Click here to learn about the methods in this class.</a>
