@@ -8,6 +8,7 @@ This class extends the **__Error** class which provides an easy to use error sys
 
 1. <a href="#constructor">Constructor</a>
 2. <a href="#getsections">GetSections</a>
+
 <h2>Constructor</h2>
 
 This simply constructs the class.
