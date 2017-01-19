@@ -88,3 +88,9 @@ This class contains the methods to handle input.
 This class contains miscellaneous methods that aren't categorised ATM.
 
 <a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Misc">Click here to learn about the methods in this class.</a>
+
+<h2>Path.php</h2>
+
+This class contains methods to retrieve resources from the public directory.
+
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Path">Click here to learn about the methods in this class.</a>
