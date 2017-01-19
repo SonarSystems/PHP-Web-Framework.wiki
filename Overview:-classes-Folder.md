@@ -65,6 +65,12 @@ This class contains the methods to log errors.
 
 <a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Error">Click here to learn about the methods in this class.</a>
 
+<h2>Forum.php</h2>
+
+This class contains the methods to build a forum.
+
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Forum">Click here to learn about the methods in this class.</a>
+
 <h2>Hash.php</h2>
 
 This class contains the methods to create secure hashes.
