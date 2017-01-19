@@ -100,3 +100,9 @@ This class contains methods to retrieve resources from the public directory.
 This class contains methods to use Google's ReCAPTCHA library.
 
 <a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-ReCAPTCHA">Click here to learn about the methods in this class.</a>
+
+<h2>Redirect.php</h2>
+
+This class contains functionality redirect the user to another part of the website.
+
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Redirect">Click here to learn about the methods in this class.</a>
