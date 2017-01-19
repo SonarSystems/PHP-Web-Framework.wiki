@@ -94,3 +94,9 @@ This class contains miscellaneous methods that aren't categorised ATM.
 This class contains methods to retrieve resources from the public directory.
 
 <a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Path">Click here to learn about the methods in this class.</a>
+
+<h2>ReCAPTCHA.php</h2>
+
+This class contains methods to use Google's ReCAPTCHA library.
+
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-ReCAPTCHA">Click here to learn about the methods in this class.</a>
