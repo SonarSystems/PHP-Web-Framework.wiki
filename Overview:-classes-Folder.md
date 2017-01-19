@@ -106,3 +106,9 @@ This class contains methods to use Google's ReCAPTCHA library.
 This class contains functionality redirect the user to another part of the website.
 
 <a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Redirect">Click here to learn about the methods in this class.</a>
+
+<h2>Session.php</h2>
+
+This class contains functionality to handle site sessions.
+
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Session">Click here to learn about the methods in this class.</a>
