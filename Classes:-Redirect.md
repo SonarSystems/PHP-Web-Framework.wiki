@@ -4,7 +4,7 @@ This class provides functionality to redirect the user to another view/page. The
 
 ## Contents
 
-1. <a href="#To">To</a>
+1. <a href="#to">To</a>
 
 <h2>To</h2>
 
