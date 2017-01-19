@@ -82,3 +82,9 @@ This class contains the methods to create secure hashes.
 This class contains the methods to handle input.
 
 <a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Input">Click here to learn about the methods in this class.</a>
+
+<h2>Misc.php</h2>
+
+This class contains miscellaneous methods that aren't categorised ATM.
+
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Misc">Click here to learn about the methods in this class.</a>
