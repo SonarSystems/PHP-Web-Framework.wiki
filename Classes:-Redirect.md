@@ -13,7 +13,7 @@ This method redirects the user to another view/page.
 ### Usage:
 
 ```
-Sonar\Path::To( $location = null );
+Sonar\Redirect::To( $location = null );
 ```
 
 **$location** is the view/page to redirect the user to.<br /><br />
