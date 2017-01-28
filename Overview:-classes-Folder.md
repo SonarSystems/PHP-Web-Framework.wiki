@@ -112,3 +112,9 @@ This class contains functionality redirect the user to another part of the websi
 This class contains functionality to handle site sessions.
 
 <a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Session">Click here to learn about the methods in this class.</a>
+
+<h2>User.php</h2>
+
+This class contains functionality to handle the user system.
+
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Session">Click here to learn about the methods in this class.</a>
