@@ -130,3 +130,9 @@ This class contains functionality for site session tokens.
 This class contains functionality to handle the user system.
 
 <a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-User">Click here to learn about the methods in this class.</a>
+
+<h2>Validate.php</h2>
+
+This class contains functionality to validate data.
+
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Validate">Click here to learn about the methods in this class.</a>
