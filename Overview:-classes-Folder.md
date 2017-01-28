@@ -117,4 +117,4 @@ This class contains functionality to handle site sessions.
 
 This class contains functionality to handle the user system.
 
-<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Session">Click here to learn about the methods in this class.</a>
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-User">Click here to learn about the methods in this class.</a>
