@@ -119,6 +119,12 @@ This class contains functionality to handle time.
 
 <a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Time">Click here to learn about the methods in this class.</a>
 
+<h2>Token.php</h2>
+
+This class contains functionality for site session tokens.
+
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Token">Click here to learn about the methods in this class.</a>
+
 <h2>User.php</h2>
 
 This class contains functionality to handle the user system.
