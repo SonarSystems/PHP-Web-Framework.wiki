@@ -93,7 +93,7 @@ To access this configuration file use the name 'mysql'.
 'enabled' => true,
 ```
 
-This is a toggle for whether or not your website uses a database. If you are not using a database then set it to false;
+This is a toggle for whether or not your website uses a database. If you are not using a database then set it to false.
 
 ***
 
@@ -117,7 +117,7 @@ This is the username required to login ito your database.
 'password' => '',
 ```
 
-This is the password required to login into your database..
+This is the password required to login into your database.
 
 ***
 
@@ -126,6 +126,22 @@ This is the password required to login into your database..
 ```
 
 This is the name of the database you want to connect to.
+
+#### EMAIL_CONFIG.php
+
+```
+$name = 'email';
+```
+
+To access this configuration file use the name 'social'.
+
+***
+
+```
+'enabled' => true,
+```
+
+This is a toggle for whether or not your website uses the email system (which uses PHPMailer). If you are not using the email system then set it to false.
 
 #### FORUM_CONFIG.php
 
@@ -311,12 +327,13 @@ These are the table names for where the users social login details will be store
 
 ```
 'isEnabled' => array(
+    'hybridAuth' => true,
     'google' => true,
     'facebook' => true
 )
 ```
 
-These are toggles for the different social logins your website uses.
+These are toggles for the different social logins your website uses and the overall social library.
 
 ***
 
