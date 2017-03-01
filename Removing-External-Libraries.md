@@ -10,7 +10,7 @@ Any libraries not required can be removed using 2 easy steps:
 2. <a href="#removehybridauth">Remove hybridauth</a>
 3. <a href="#removephpmailer">Remove PHPMailer</a>
 
-<h2>Remove Google ReCAPTCHA</h2>
+<h2 id="removegooglerecaptcha">Remove Google ReCAPTCHA</h2>
 
 This shows you the process of removing the Google ReCAPTCHA library.<br />
 
