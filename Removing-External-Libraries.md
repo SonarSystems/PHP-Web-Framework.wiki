@@ -16,9 +16,9 @@ This shows you the process of removing the Google ReCAPTCHA library.<br />
 
 ### Step 1: Disable library in framework
 
-Open core/__CONFIGS/SECURITY_CONFIG.php<br />
+Open **core/__CONFIGS/SECURITY_CONFIG.php**<br />
 
-Change the enabled property to false:
+Change the **enabled** property to **false**:
 
 ```
 $array = array(
@@ -41,3 +41,7 @@ $array = array(
     )
 );
 ```
+
+### Step 2: Remove library from framework directory
+
+Go to **libs/** and remove the folder titled **GoogleReCAPTCHA**
