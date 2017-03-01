@@ -133,7 +133,7 @@ This is the name of the database you want to connect to.
 $name = 'email';
 ```
 
-To access this configuration file use the name 'social'.
+To access this configuration file use the name 'email'.
 
 ***
 
