@@ -16,7 +16,7 @@ This simply constructs the class.
 ### Example Usage:
 
 ```
-$css = new Sonar\CSS:( );
+$css = new Sonar\CSS( );
 ```
 
 <h2>Import</h2>
