@@ -24,6 +24,10 @@ This file provides an easy way of implementing a cross platform favicon, the fil
 
 To generate a set of cross platform favicons use the following link <a href="http://realfavicongenerator.net/">http://realfavicongenerator.net/</a>
 
+### METATAGS.php
+
+This file contains all meta tags and any future additions/revisions to the meta tags.
+
 ### JavaScript Folder
 
 #### END_OF_BODY.js
