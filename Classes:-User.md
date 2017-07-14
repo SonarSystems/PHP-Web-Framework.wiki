@@ -28,6 +28,7 @@ This class extends the **__Error** class which provides an easy to use error sys
 20. <a href="#sociallogin">SocialLogin</a>
 21. <a href="#hybridauth">HybridAuth</a>
 22. <a href="#isadmin">IsAdmin</a>
+23. <a href="#verifypasswordresettime">VerifyPasswordResetTime</a>
 
 
 <h2>Constructor</h2>
@@ -317,3 +318,15 @@ $user->IsAdmin( $username )
 ```
 
 **$username** is the username of the user to check.<br /><br />
+
+<h2>VerifyPasswordResetTime</h2>
+
+This method checks the user is resetting their password within the designated time set in the users config.
+
+### Usage
+
+```
+$user->VerifyPasswordResetTime( $user )
+```
+
+**$user** is the username of the user to check.<br /><br />
