@@ -398,7 +398,7 @@ This is name of the table where the users's privilege id's are stored inside the
 'passwordResetExpiration' => 60 * 60 * 24 * 2
 ```
 
-This is the amount of time the reset password email link is valid for.
+This is the amount of time the reset password email link is valid for. To have no limit set it to 0.
 
 #### WEBSITE_CONFIG.php
 
