@@ -7,6 +7,7 @@ This class provides functionality to handle time. The class methods are static s
 1. <a href="#epochtodatetime">EpochToDateTime</a>
 2. <a href="#converttoseconds">ConvertToSeconds</a>
 3. <a href="#converttomilliseconds">ConvertToMilliseconds</a>
+4. <a href="#addzero">AddZero</a>
 
 <h2>EpochToDateTime</h2>
 
@@ -78,3 +79,15 @@ Sonar\Time::ConvertToMilliseconds( $unit, $type )
 **weeks**      
 **months**     
 **years**
+
+<h2>AddZero</h2>
+
+This method converts a value below 10 such as 9 to 09
+
+### Usage:
+
+```
+Sonar\Time::AddZero( $number )
+```
+
+**$number** is the number to add a zero to.<br /><br />
