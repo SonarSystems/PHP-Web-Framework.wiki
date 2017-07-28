@@ -16,6 +16,7 @@ This class provides functionality to access and manipulate a database. This clas
 10. <a href="#first">First</a>
 11. <a href="#error">Error</a>
 12. <a href="#count">Count</a>
+13. <a href="#flush">Flush</a>
 
 <h2>Constructor</h2>
 
@@ -201,4 +202,14 @@ This method returns a count of the number of results returned from the previous 
 
 ```
 $dbInstance->Count( );
+```
+
+<h2>Flush</h2>
+
+This method removes the previous database instances result.
+
+### Usage:
+
+```
+$dbInstance->Flush( );
 ```
