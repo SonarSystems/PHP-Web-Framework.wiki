@@ -205,6 +205,7 @@ $notification->MarkAllAsViewedForUser( $userid );
 
 ```
 $notification->MarkAllAsViewedForUser( 4 );
+```
 
 <h2>UnmarkAllAsViewedForUser</h2>
 
@@ -222,6 +223,7 @@ $notification->UnmarkAllAsViewedForUser( $userid );
 
 ```
 $notification->UnmarkAllAsViewedForUser( 4 );
+```
 
 <h2>MarkAllAsOpenedForUser</h2>
 
@@ -239,6 +241,7 @@ $notification->MarkAllAsOpenedForUser( $userid );
 
 ```
 $notification->MarkAllAsOpenedForUser( 4 );
+```
 
 <h2>UnmarkAllAsOpenedForUser</h2>
 
@@ -274,6 +277,7 @@ $notification->MarkAsViewed( $notificationid );
 
 ```
 $notification->MarkAsViewed( 4 );
+```
 
 <h2>UnmarkAsViewed</h2>
 
@@ -309,6 +313,7 @@ $notification->MarkAsOpened( $notificationid );
 
 ```
 $notification->MarkAsOpened( 4 );
+```
 
 <h2>UnmarkAsOpened</h2>
 
