@@ -50,7 +50,7 @@ This method updates the user's details in the database.
 ### Usage
 
 ```
-$user->Update( $fields = array( ), $id = null )
+$user->Update( $fields = array( ), $id = null );
 ```
 
 **$fields** are the fields to update.<br /><br />
@@ -72,7 +72,7 @@ This method updates the user's details in the database.
 ### Usage
 
 ```
-$user->Create( $fields = array( ) )
+$user->Create( $fields = array( ) );
 ```
 
 **$fields** is the data to create the user with.<br /><br />
@@ -97,7 +97,7 @@ This method find's a user and retrieves their details.
 ### Usage
 
 ```
-$user->Find( $user = null )
+$user->Find( $user = null );
 ```
 
 **$user** is the id, username or email address to find a user by.<br /><br />
@@ -109,7 +109,7 @@ This method find's a user based on their email address.
 ### Usage
 
 ```
-$user->FindUsingEmail( $email = null )
+$user->FindUsingEmail( $email = null );
 ```
 
 **$email** is the email address to find a user by.<br /><br />
@@ -121,7 +121,7 @@ This method check's if the password matches the user's password.
 ### Usage
 
 ```
-$user->VerifyPassword( $passwordToVerify )
+$user->VerifyPassword( $passwordToVerify );
 ```
 
 **$passwordToVerify** is the password to verify against the user that has already been retrieved.<br /><br />
@@ -133,7 +133,7 @@ This method logs the user in.
 ### Usage
 
 ```
-$user->Login( $username = null, $password = null, $remember = false )
+$user->Login( $username = null, $password = null, $remember = false );
 ```
 
 **$username** is the username of the user.<br /><br />
@@ -147,7 +147,7 @@ This method checks if the activation code matches the one in the database.
 ### Usage
 
 ```
-$user->VerifyActivationCode( $user, $code )
+$user->VerifyActivationCode( $user, $code );
 ```
 
 **$user** is the id, username or email address of the user to verify.<br /><br />
@@ -160,7 +160,7 @@ This method checks if the password reset code matches the one in the database.
 ### Usage
 
 ```
-$user->VerifyResetCode( $user, $code )
+$user->VerifyResetCode( $user, $code );
 ```
 
 **$user** is the id, username or email address of the user to verify.<br /><br />
@@ -173,7 +173,7 @@ This method checks if the user is activated.
 ### Usage
 
 ```
-$user->IsActivated( $user = null )
+$user->IsActivated( $user = null );
 ```
 
 **$user** is the id, username or email address of the user to check.<br /><br />
@@ -185,7 +185,7 @@ This method activates a user.
 ### Usage
 
 ```
-$user->ActivateUser( $user )
+$user->ActivateUser( $user );
 ```
 
 **$user** is the id, username or email address of the user to activate.<br /><br />
@@ -197,7 +197,7 @@ This method checks if a user exists.
 ### Usage
 
 ```
-$user->Exists( )
+$user->Exists( );
 ```
 
 <h2>Logout</h2>
@@ -207,7 +207,7 @@ This method logs the user out.
 ### Usage
 
 ```
-$user->Logout( )
+$user->Logout( );
 ```
 
 <h2>Data</h2>
@@ -217,7 +217,7 @@ This method returns the users details.
 ### Usage
 
 ```
-$user->Data( )
+$user->Data( );
 ```
 
 <h2>IsUserLoggedIn</h2>
@@ -227,7 +227,7 @@ This method checks if the user is already logged in.
 ### Usage
 
 ```
-$user->IsUserLoggedIn( )
+$user->IsUserLoggedIn( );
 ```
 
 <h2>IsOnlySociallyLoggedIn</h2>
@@ -237,7 +237,7 @@ This method checks if the user is has only logged in using social media.
 ### Usage
 
 ```
-$user->IsOnlySociallyLoggedIn( )
+$user->IsOnlySociallyLoggedIn( );
 ```
 
 <h2>CheckPasswordSaltExists</h2>
@@ -247,7 +247,7 @@ This method checks if the user password reset salt exists.
 ### Usage
 
 ```
-$user->CheckPasswordSaltExists( $username )
+$user->CheckPasswordSaltExists( $username );
 ```
 
 **$username** is the username to check.<br /><br />
@@ -259,7 +259,7 @@ This method creates a password reset salt.
 ### Usage
 
 ```
-$user->CreatePasswordResetSalt( $username, $salt )
+$user->CreatePasswordResetSalt( $username, $salt );
 ```
 
 **$username** is the username to create a reset password salt for.<br /><br />
@@ -272,7 +272,7 @@ This method removes the reset password row for a user.
 ### Usage
 
 ```
-$user->ClearPasswordResetTable( $username )
+$user->ClearPasswordResetTable( $username );
 ```
 
 **$username** is the username to clear the password reset for.<br /><br />
@@ -284,7 +284,7 @@ This method logs the user in using social media.
 ### Usage
 
 ```
-$user->SocialLogin( $id, $emailAddress, $serviceName )
+$user->SocialLogin( $id, $emailAddress, $serviceName );
 ```
 
 **$id** is the id of the user to login.<br /><br />
@@ -294,7 +294,7 @@ $user->SocialLogin( $id, $emailAddress, $serviceName )
 ### Example
 
 ```
-$user->SocialLogin( 1, "example@example.com, "Google" )
+$user->SocialLogin( 1, "example@example.com, "Google" );
 ```
 
 <h2>HybridAuth</h2>
@@ -304,7 +304,7 @@ This method returns the hybrid auth plugin.
 ### Usage
 
 ```
-$user->HybridAuth( )
+$user->HybridAuth( );
 ```
 
 <h2>IsAdmin</h2>
@@ -314,7 +314,7 @@ This method checks if a user is an admin.
 ### Usage
 
 ```
-$user->IsAdmin( $username )
+$user->IsAdmin( $username );
 ```
 
 **$username** is the username of the user to check.<br /><br />
@@ -326,7 +326,7 @@ This method checks the user is resetting their password within the designated ti
 ### Usage
 
 ```
-$user->VerifyPasswordResetTime( $user )
+$user->VerifyPasswordResetTime( $user );
 ```
 
 **$user** is the username of the user to check.<br /><br />
