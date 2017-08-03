@@ -29,6 +29,6 @@ This library is used to provide social login functionality within the existing u
 
 This library is used to provide a better mailing system.
 
-**Version Used In This Framework:** 5.2.16<br />
+**Version Used In This Framework:** 5.2.23<br />
 **GitHub Link:** <a href="https://github.com/PHPMailer/PHPMailer">https://github.com/PHPMailer/PHPMailer</a><br />
 **Main Website Link:** <a href="http://phpmailer.worxware.com/">http://phpmailer.worxware.com/</a><br />
