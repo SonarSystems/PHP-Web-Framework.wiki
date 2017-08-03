@@ -27,7 +27,7 @@ This method inserts a post into the database.
 ### Example Usage
 
 ```
-$blog->InsertPost( $title, $highlight, $body )
+$blog->InsertPost( $title, $highlight, $body );
 ```
 
 **$title** is the heading/title of the blog post.<br /><br />
