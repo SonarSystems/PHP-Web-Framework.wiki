@@ -26,5 +26,5 @@ This method retrieves checks if the ReCAPTCHA button has been successfully selec
 ### Usage
 
 ```
-$recaptcha->Check( $forceLoad = true )
+$recaptcha->Check( $forceLoad = true );
 ```
