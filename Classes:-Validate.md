@@ -34,7 +34,7 @@ This method validates a set of data based on certain conditions.
 ### Usage
 
 ```
-$validation->Check( $source, $items = array( ), $errorNames = array( ) )
+$validation->Check( $source, $items = array( ), $errorNames = array( ) );
 ```
 
 **$source** is the source of the data to validate.<br /><br />
@@ -77,13 +77,13 @@ This method checks the minimum length.
 ### Usage
 
 ```
-$validation->Min( $value1, $value2 )
+$validation->Min( $value1, $value2 );
 ```
 
 as it is a static method it can also be called like this 
 
 ```
-Sonar\Validate::Min( $value1, $value2 )
+Sonar\Validate::Min( $value1, $value2 );
 ```
 
 **$value1** is the data to check the length of.<br /><br />
@@ -96,13 +96,13 @@ This method checks the Maximum length.
 ### Usage
 
 ```
-$validation->Max( $value1, $value2 )
+$validation->Max( $value1, $value2 );
 ```
 
 as it is a static method it can also be called like this 
 
 ```
-Sonar\Validate::Max( $value1, $value2 )
+Sonar\Validate::Max( $value1, $value2 );
 ```
 
 **$value1** is the data to check the length of.<br /><br />
@@ -115,13 +115,13 @@ This method checks if 2 values match each other using _===_.
 ### Usage
 
 ```
-$validation->Matches( $value1, $value2 )
+$validation->Matches( $value1, $value2 );
 ```
 
 as it is a static method it can also be called like this 
 
 ```
-Sonar\Validate::Matches( $value1, $value2 )
+Sonar\Validate::Matches( $value1, $value2 );
 ```
 
 **$value1** is the first value to compare.<br /><br />
@@ -134,7 +134,7 @@ This method checks if the data is unique.
 ### Usage
 
 ```
-$validation->Unique( $id, $value, $tablename )
+$validation->Unique( $id, $value, $tablename );
 ```
 
 **$id** is the field/column to check.<br /><br />
@@ -148,7 +148,7 @@ This method checks if the data already exists in the database.
 ### Usage
 
 ```
-$validation->Exists( $id, $value, $tablename )
+$validation->Exists( $id, $value, $tablename );
 ```
 
 **$id** is the field/column to check.<br /><br />
@@ -162,13 +162,13 @@ This method checks if the value is of type email.
 ### Usage
 
 ```
-$validation->Email( $value )
+$validation->Email( $value );
 ```
 
 as it is a static method it can also be called like this 
 
 ```
-Sonar\Validate::Email( $value )
+Sonar\Validate::Email( $value );
 ```
 
 **$value** is the value to check.<br /><br />
@@ -180,13 +180,13 @@ This method checks if the value is a URL.
 ### Usage
 
 ```
-$validation->URL( $value )
+$validation->URL( $value );
 ```
 
 as it is a static method it can also be called like this 
 
 ```
-Sonar\Validate::URL( $value )
+Sonar\Validate::URL( $value );
 ```
 
 **$value** is the value to check.<br /><br />
@@ -198,13 +198,13 @@ This method checks if the value is a number.
 ### Usage
 
 ```
-$validation->Numeric( $value )
+$validation->Numeric( $value );
 ```
 
 as it is a static method it can also be called like this 
 
 ```
-Sonar\Validate::Numeric( $value )
+Sonar\Validate::Numeric( $value );
 ```
 
 **$value** is the value to check.<br /><br />
