@@ -16,7 +16,7 @@ This method converts epoch time (in milliseconds) to a human readable format.
 ### Usage:
 
 ```
-Sonar\Time::EpochToDateTime( $epoch, $type = "fulldatetime" )
+Sonar\Time::EpochToDateTime( $epoch, $type = "fulldatetime" );
 ```
 
 **$epoch** is the epoch time in millisecond.<br /><br />
@@ -41,7 +41,7 @@ This method converts a number time value to second.
 ### Usage:
 
 ```
-Sonar\Time::ConvertToSeconds( $unit, $type )
+Sonar\Time::ConvertToSeconds( $unit, $type );
 ```
 
 **$unit** is the time value.<br /><br />
@@ -64,7 +64,7 @@ This method converts a number time value to milliseconds.
 ### Usage:
 
 ```
-Sonar\Time::ConvertToMilliseconds( $unit, $type )
+Sonar\Time::ConvertToMilliseconds( $unit, $type );
 ```
 
 **$unit** is the time value.<br /><br />
@@ -87,7 +87,7 @@ This method converts a value below 10 such as 9 to 09
 ### Usage:
 
 ```
-Sonar\Time::AddZero( $number )
+Sonar\Time::AddZero( $number );
 ```
 
 **$number** is the number to add a zero to.<br /><br />
