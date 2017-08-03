@@ -21,7 +21,7 @@ This library is used to authenticate users to prevent bots from accessing the si
 
 This library is used to provide social login functionality within the existing user system.
 
-**Version Used In This Framework:** 2.7.0<br />
+**Version Used In This Framework:** 2.9.5<br />
 **GitHub Link:** <a href="https://github.com/hybridauth/hybridauth">https://github.com/hybridauth/hybridauth</a><br />
 **Main Website Link:** <a href="http://hybridauth.github.io/hybridauth/">http://hybridauth.github.io/hybridauth/</a><br />
 
