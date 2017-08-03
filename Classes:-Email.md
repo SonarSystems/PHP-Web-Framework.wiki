@@ -26,7 +26,7 @@ This method sends an email.
 ### Usage
 
 ```
-$email->Send( $to = array( ), $from = array( ), $replyTo = array( ), $subject, $body, $isTemplate = false, $variables = false )
+$email->Send( $to = array( ), $from = array( ), $replyTo = array( ), $subject, $body, $isTemplate = false, $variables = false );
 ```
 
 **$to** is all the recipients email addresses.<br /><br />
