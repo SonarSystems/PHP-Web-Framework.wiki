@@ -44,7 +44,7 @@ This method retrieves all the forum top level sections from the database.
 ### Usage
 
 ```
-$forum->GetSections( $forceLoad = true )
+$forum->GetSections( $forceLoad = true );
 ```
 
 **$forceLoad** is whether or not you want to load the data again from the database, by default it is true. It should always be true the first time being called on a page, it is also optional.<br /><br />
@@ -56,7 +56,7 @@ This method retrieves all the categories for a particular section in the forum f
 ### Usage
 
 ```
-$forum->GetCategories( $id, $forceLoad = true )
+$forum->GetCategories( $id, $forceLoad = true );
 ```
 
 **$id** is the section ID which you would like to retrieve all the categories for.<br /><br />
@@ -69,7 +69,7 @@ This method retrieves all the questions for a particular category in the forum f
 ### Usage
 
 ```
-$forum->GetQuestions( $id, $forceLoad = true )
+$forum->GetQuestions( $id, $forceLoad = true );
 ```
 
 **$id** is the category ID which you would like to retrieve all the categories for.<br /><br />
@@ -82,7 +82,7 @@ This method retrieves a single forum section from the database.
 ### Usage
 
 ```
-$forum->GetSection( $id )
+$forum->GetSection( $id );
 ```
 
 **$id** is the ID of the section which you would like to retrieve.<br /><br />
@@ -94,7 +94,7 @@ This method retrieves a single forum category from the database.
 ### Usage
 
 ```
-$forum->GetCategory( $id )
+$forum->GetCategory( $id );
 ```
 
 **$id** is the ID of the category which you would like to retrieve.<br /><br />
@@ -106,7 +106,7 @@ This method retrieves a single forum question from the database.
 ### Usage
 
 ```
-$forum->GetQuestion( $id )
+$forum->GetQuestion( $id );
 ```
 
 **$id** is the ID of the question which you would like to retrieve.<br /><br />
@@ -118,7 +118,7 @@ This method inserts a question into the database.
 ### Usage
 
 ```
-$forum->InsertQuestion( $title, $description, $categoryID )
+$forum->InsertQuestion( $title, $description, $categoryID );
 ```
 
 **$title** is the title/heading of the question.<br /><br />
