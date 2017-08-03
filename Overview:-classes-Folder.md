@@ -7,21 +7,23 @@
 2. <a href="#commentsphp">Comments.php</a>
 3. <a href="#configphp">Config.php</a>
 4. <a href="#cookiephp">Cookie.php</a>
-5. <a href="#dbphp">DB.php</a>
-6. <a href="#emailphp">Email.php</a>
-7. <a href="#errorphp">Error.php</a>
-8. <a href="#forumphp">Forum.php</a>
-9. <a href="#hashphp">Hash.php</a>
-10. <a href="#inputphp">Input.php</a>
-11. <a href="#miscphp">Misc.php</a>
-12. <a href="#pathphp">Path.php</a>
-13. <a href="#recaptchaphp">ReCAPTCHA.php</a>
-14. <a href="#redirectphp">Redirect.php</a>
-15. <a href="#sessionphp">Session.php</a>
-16. <a href="#timephp">Time.php</a>
-17. <a href="#tokenphp">Token.php</a>
-18. <a href="#userphp">User.php</a>
-19. <a href="#validatephp">Validate.php</a>
+5. <a href="#cssphp">CSS.php</a>
+6. <a href="#dbphp">DB.php</a>
+7. <a href="#emailphp">Email.php</a>
+8. <a href="#errorphp">Error.php</a>
+9. <a href="#forumphp">Forum.php</a>
+10. <a href="#hashphp">Hash.php</a>
+11. <a href="#inputphp">Input.php</a>
+12. <a href="#miscphp">Misc.php</a>
+13. <a href="#notificationsphp">Notifications.php</a>
+14. <a href="#pathphp">Path.php</a>
+15. <a href="#recaptchaphp">ReCAPTCHA.php</a>
+16. <a href="#redirectphp">Redirect.php</a>
+17. <a href="#sessionphp">Session.php</a>
+18. <a href="#timephp">Time.php</a>
+19. <a href="#tokenphp">Token.php</a>
+20. <a href="#userphp">User.php</a>
+21. <a href="#validatephp">Validate.php</a>
 
 <h2>Blog.php</h2>
 
@@ -46,6 +48,12 @@ This class contains the methods to retrieve the settings inside of the configura
 This class contains the methods to manipulate browser cookies.
 
 <a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Cookie">Click here to learn about the methods in this class.</a>
+
+<h2>CSS.php</h2>
+
+This class contains the methods to style your website using PHP.
+
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-CSS">Click here to learn about the methods in this class.</a>
 
 <h2>DB.php</h2>
 
@@ -88,6 +96,12 @@ This class contains the methods to handle input.
 This class contains miscellaneous methods that aren't categorised ATM.
 
 <a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Misc">Click here to learn about the methods in this class.</a>
+
+<h2>Notifications.php</h2>
+
+This class contains methods for implementing a notification system.
+
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Notifications">Click here to learn about the methods in this class.</a>
 
 <h2>Path.php</h2>
 
