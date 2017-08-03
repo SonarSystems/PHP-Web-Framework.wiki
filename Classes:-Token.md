@@ -14,7 +14,7 @@ This method sets a token.
 ### Usage:
 
 ```
-Sonar\Token::Generate( )
+Sonar\Token::Generate( );
 ```
 
 <h2>Check</h2>
@@ -24,7 +24,7 @@ This method checks if the token from the front end is correct to prevent XSS and
 ### Usage:
 
 ```
-Sonar\Token::Check( $token )
+Sonar\Token::Check( $token );
 ```
 
 **$token** is the token to check.<br /><br />
