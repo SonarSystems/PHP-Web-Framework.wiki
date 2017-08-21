@@ -17,6 +17,8 @@ This class provides functionality to access and manipulate a database. This clas
 11. <a href="#error">Error</a>
 12. <a href="#count">Count</a>
 13. <a href="#flush">Flush</a>
+14. <a href="#backup">Backup</a>
+15. <a href="#downloadbackup">DownloadBackup</a>
 
 <h2>Constructor</h2>
 
@@ -212,4 +214,40 @@ This method removes the previous database instances result.
 
 ```
 $dbInstance->Flush( );
+```
+
+<h2>Backup</h2>
+
+This method backs up the entire database into a file that is placed inside of the public directory.
+
+### Usage:
+
+```
+$dbInstance->Backup( $saveLocation );
+```
+
+**$saveLocation** is the location and filename the database backup should be saved to (relative to the public directory).<br /><br />
+
+### Example:
+
+```
+$dbInstance->Backup( "Location/Filename");
+```
+
+<h2>DownloadBackup</h2>
+
+This method downloads the database backup.
+
+### Usage:
+
+```
+$dbInstance->DatabaseBackup( $location );
+```
+
+**$location** is the location and filename of the backup to download (relative to the public directory).<br /><br />
+
+### Example:
+
+```
+$dbInstance->DatabaseBackup( "Location/Filename");
 ```
