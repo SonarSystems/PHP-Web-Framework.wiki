@@ -14,16 +14,17 @@
 9. <a href="#forumphp">Forum.php</a>
 10. <a href="#hashphp">Hash.php</a>
 11. <a href="#inputphp">Input.php</a>
-12. <a href="#miscphp">Misc.php</a>
-13. <a href="#notificationsphp">Notifications.php</a>
-14. <a href="#pathphp">Path.php</a>
-15. <a href="#recaptchaphp">ReCAPTCHA.php</a>
-16. <a href="#redirectphp">Redirect.php</a>
-17. <a href="#sessionphp">Session.php</a>
-18. <a href="#timephp">Time.php</a>
-19. <a href="#tokenphp">Token.php</a>
-20. <a href="#userphp">User.php</a>
-21. <a href="#validatephp">Validate.php</a>
+12. <a href="#imagephp">Image.php</a>
+13. <a href="#miscphp">Misc.php</a>
+14. <a href="#notificationsphp">Notifications.php</a>
+15. <a href="#pathphp">Path.php</a>
+16. <a href="#recaptchaphp">ReCAPTCHA.php</a>
+17. <a href="#redirectphp">Redirect.php</a>
+18. <a href="#sessionphp">Session.php</a>
+19. <a href="#timephp">Time.php</a>
+20. <a href="#tokenphp">Token.php</a>
+21. <a href="#userphp">User.php</a>
+22. <a href="#validatephp">Validate.php</a>
 
 <h2>Blog.php</h2>
 
@@ -84,6 +85,12 @@ This class contains the methods to build a forum.
 This class contains the methods to create secure hashes.
 
 <a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Hash">Click here to learn about the methods in this class.</a>
+
+<h2>Image.php</h2>
+
+This class contains the methods to handle images.
+
+<a href="https://github.com/SonarSystems/PHP-Web-Framework/wiki/Classes:-Image">Click here to learn about the methods in this class.</a>
 
 <h2>Input.php</h2>
 
