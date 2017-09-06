@@ -13,8 +13,8 @@
 8. <a href="#errorphp">Error.php</a>
 9. <a href="#forumphp">Forum.php</a>
 10. <a href="#hashphp">Hash.php</a>
-11. <a href="#inputphp">Input.php</a>
-12. <a href="#imagephp">Image.php</a>
+11. <a href="#imagephp">Image.php</a>
+12. <a href="#inputphp">Input.php</a>
 13. <a href="#miscphp">Misc.php</a>
 14. <a href="#notificationsphp">Notifications.php</a>
 15. <a href="#pathphp">Path.php</a>
