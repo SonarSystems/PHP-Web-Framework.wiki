@@ -1,5 +1,8 @@
 # classes Folder
 
+There are 2 folders within the Classes folder:
+* core - these are the frameworks own classes
+* custom - where your classes should be placed for your project
 
 ## Contents
 
