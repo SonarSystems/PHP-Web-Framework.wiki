@@ -464,6 +464,14 @@ This is the websites root which is calculated dynamically and **shouldn't be cha
 
 This is the webites domain name which is dynamically calculated and **shouldn't be changed**.
 
+***
+
+```
+'isAMPEnabled' => false
+```
+
+This enables Google AMP for your website.
+
 
 <h2>FILES_TO_INCLUDE.php</h2>
 
