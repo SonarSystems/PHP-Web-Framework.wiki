@@ -5,7 +5,8 @@ This class provides functionality to create the appropriate paths to resources o
 ## Contents
 
 1. <a href="#prependroot">PrependRoot</a>
-2. <a href="#to">To</a>
+2. <a href="#pathtoself">PathToSelf</a>
+3. <a href="#to">To</a>
 
 <h2>PrependRoot</h2>
 
@@ -18,6 +19,16 @@ Sonar\Path::PrependRoot( $location = null );
 ```
 
 **$location** is the location of the file within the public folder.<br /><br />
+
+<h2>PathToSelf</h2>
+
+This method returns the path of the current view.
+
+### Usage:
+
+```
+Sonar\Path::PathToSelf( );
+```
 
 <h2>To</h2>
 
