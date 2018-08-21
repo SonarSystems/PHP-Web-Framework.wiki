@@ -220,14 +220,14 @@ This method returns the users details.
 $user->Data( );
 ```
 
-<h2>IsUserLoggedIn</h2>
+<h2>IsLoggedIn</h2>
 
 This method checks if the user is already logged in.
 
 ### Usage
 
 ```
-$user->IsUserLoggedIn( );
+$user->IsUserLoggedIn( $checkSocial = true );
 ```
 
 <h2>IsOnlySociallyLoggedIn</h2>
@@ -237,8 +237,10 @@ This method checks if the user is has only logged in using social media.
 ### Usage
 
 ```
-$user->IsOnlySociallyLoggedIn( );
+$user->IsOnlySociallyLoggedIn( $checkSocial = true );
 ```
+
+**$checkSocial** to check social accounts as well, optional and is set to true by default.<br /><br />
 
 <h2>CheckPasswordSaltExists</h2>
 
